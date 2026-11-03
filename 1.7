@@ -1,0 +1,238 @@
+Первая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        int count = 0;
+
+        while (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            count++;
+            if (num < 0) {
+                break;
+            }
+        }
+        System.out.println(count);
+    }
+}
+
+Вторая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        int sum = 0;
+        
+        while (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            
+            if (num > 10) {
+                sum += num;
+            }
+        
+            if (num % 5 == 0) {
+                break;
+            }
+        }
+        System.out.println(sum);
+    }
+}
+
+Третья Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        int totalSum = 0;
+        
+        while (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            
+            if (num < 10 || num > 99) {
+                break;
+            }
+            
+            totalSum += (num / 10) + (num % 10);
+        }
+        
+        System.out.println(totalSum);
+    }
+}
+
+Четвёртая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num1 = scanner.nextInt();
+            int num2 = scanner.nextInt();
+            
+            int chastnoye = 0;
+            
+            while (num1 >= num2) {
+                num1 -= num2;
+                chastnoye++;
+            }
+            System.out.println(chastnoye + " " + num1);
+        }
+    }
+}
+
+Пятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num1 = scanner.nextInt();
+            int count = 0;
+            
+            while (num1 > 0) {
+                num1 /= 2;
+                count++;
+            }
+            
+            System.out.println(count);
+        }
+    }
+}
+
+Шестая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int sum = 0;
+            
+            for (int i = 25; i <= num; i++) {
+                if (i % 2 == 0) {
+                    sum += i;
+                }
+            }
+            System.out.println(sum);
+        }
+    }
+}
+
+Седьмая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int count = 0;
+            
+            if (num == 0) {
+                count = 1;
+            } else {
+                while (num > 0) {
+                    num /= 10;
+                    count++;
+                }
+            }
+            
+            System.out.println(count);
+        }
+    }
+}
+
+Восьмая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            boolean found = false;
+            
+            while (num > 0) {
+                int digit = num % 10;
+                
+                if (digit % 2 != 0) {
+                    System.out.println(digit);
+                    found = true;
+                    break;
+                }
+                
+                num /= 10;
+            }
+            
+            if (!found) {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+
+Девятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int minDigit = 9;
+            
+            while (num > 0) {
+                int digit = num % 10;
+                
+                if (digit != 0 && digit < minDigit) {
+                    minDigit = digit;
+                }
+                
+                num /= 10;
+            }
+            System.out.println(minDigit);
+        }
+    }
+}
+
+Десятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            
+            int current = num + 1;
+            
+            while (true) {
+                boolean isPrime = true;
+                
+                if (current <= 1) {
+                    isPrime = false;
+                } else {
+                    for (int i = 2; i * i <= current; i++) {
+                        if (current % i == 0) {
+                            isPrime = false;
+                            break;
+                        }
+                    }
+                }
+                
+                if (isPrime) {
+                    System.out.println(current);
+                    break;
+                }
+                
+
+                current++;
+            }
+        }
+    }
+}
