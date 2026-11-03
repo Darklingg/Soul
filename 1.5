@@ -1,0 +1,119 @@
+Первая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextDouble()) {
+            double num1 = scanner.nextDouble();
+            
+            if (num1 >= 3 && num1 <= 8) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
+
+Вторая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextDouble()) {
+            double num1 = scanner.nextDouble();
+            
+            if ((num1 >= -3 && num1 <= 5) || (num1 >= 9 && num1 <= 15)) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
+
+Третья Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextDouble()) {
+            double num1 = scanner.nextDouble();
+            
+            if (!((num1 >= -2 && num1 <= 3) || (num1 >= 6 && num1 <= 9))) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
+
+Четвёртая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num1 = scanner.nextInt();
+            
+            if (num1 >= 100 && num1 <= 999 && num1 % 5 == 0) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
+
+Пятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        // Считываем 4 целых числа
+        if (scanner.hasNextInt()) {
+            int num1 = scanner.nextInt();
+            int num2 = scanner.nextInt();
+            int num3 = scanner.nextInt();
+            int num4 = scanner.nextInt();
+            
+            // Проверяем сумму каждой из 6 возможных пар чисел
+            if ((num1 + num2 == 0) || (num1 + num3 == 0) || (num1 + num4 == 0) || 
+                (num2 + num3 == 0) || (num2 + num4 == 0) || (num3 + num4 == 0)) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
+
+
+Шестая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num1 = scanner.nextInt();
+            int num2 = scanner.nextInt();
+            int num3 = scanner.nextInt();
+            
+            // Проверяем все возможные пары на четность
+            if ((num1 % 2 == 0 && num2 % 2 == 0) || 
+                (num2 % 2 == 0 && num3 % 2 == 0) || 
+                (num1 % 2 == 0 && num3 % 2 == 0)) {
+                System.out.println("true");
+            } else {
+                System.out.println("false");
+            }
+        }
+    }
+}
