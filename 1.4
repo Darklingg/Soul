@@ -1,0 +1,69 @@
+Первая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        int num2 = scanner.nextInt();
+        
+        System.out.println(num2 >= 32 ? 0 : num1 & (~0 << num2));
+    }
+}
+
+Вторая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        
+        System.out.println(1 << num1);
+    }
+}
+
+Третья Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        int num2 = scanner.nextInt();
+        
+        System.out.println(num1 | (1 << num2));
+    }
+}
+
+Четвёртая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        int num2 = scanner.nextInt();
+        
+        System.out.println(num1 ^ (1 << num2));
+    }
+}
+
+Пятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        int num2 = scanner.nextInt();
+        
+        System.out.println(num2 >= 32 ? num1 : num1 & ((1 << num2) - 1));
+    }
+}
+
+Шестая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        int num1 = scanner.nextInt();
+        
+        System.out.println(num1 & (num1 - 1));
+    }
+}
