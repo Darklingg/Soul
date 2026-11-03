@@ -1,0 +1,256 @@
+Первая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int n = scanner.nextInt();
+            int[] array = new int[n];
+
+            for (int i = 0; i < n; i++) {
+                if (scanner.hasNextInt()) {
+                    array[i] = scanner.nextInt();
+                }
+            }
+            if (scanner.hasNextInt()) {
+                int x = scanner.nextInt();
+                
+                int resultIndex = -1;
+                
+                // Ищем число X в массиве
+                for (int i = 0; i < n; i++) {
+                    if (array[i] == x) {
+                        resultIndex = i + 1;
+                        break;
+                    }
+                }
+                if (resultIndex != -1) {
+                    System.out.println(resultIndex);
+                } else {
+                    System.out.println("NO");
+                }
+            }
+        }
+    }
+}
+
+Вторая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            
+            int sum = 0;
+            boolean hasEven = false;
+            
+            for (int i = 0; i < num; i++) {
+                if (scanner.hasNextInt()) {
+                    int num2 = scanner.nextInt();
+                    
+                    if (num2 % 2 == 0) {
+                        sum += num2;
+                        hasEven = true;
+                    }
+                }
+            }
+            
+            if (hasEven) {
+                System.out.println(sum);
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+
+Третья Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            
+            double sum = 0;
+            int count = 0;
+            
+            for (int i = 0; i < num; i++) {
+                if (scanner.hasNextInt()) {
+                    int num2 = scanner.nextInt();
+                    
+                    if (num2 % 2 != 0) {
+                        sum += num2;
+                        count++;
+                    }
+                }
+            }
+            
+            if (count > 0) {
+                double average = sum / count;
+                
+                double rounded = Math.round(average * 100.0) / 100.0;
+                
+                String result = String.valueOf(rounded);
+                if (result.substring(result.indexOf('.')).length() == 2) {
+                    result += "0";
+                }
+                
+                System.out.println(result);
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+
+
+Четвёртая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int[] array = new int[num];
+            
+            for (int i = 0; i < num; i++) {
+                array[i] = 4 + 3 * i;
+            }
+            
+
+            for (int i = 0; i < num; i++) {
+                System.out.print(array[i]);
+                if (i < num - 1) {
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+Пятая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int[] array = new int[num];
+            
+            for (int i = 0; i < num; i++) {
+                if (scanner.hasNextInt()) {
+                    array[i] = scanner.nextInt();
+                }
+            }
+            
+            for (int i = 0; i < num / 2; i++) {
+                int temp = array[i];
+                array[i] = array[num - 1 - i];
+                array[num - 1 - i] = temp;
+            }
+            
+            for (int i = 0; i < num; i++) {
+                System.out.print(array[i]);
+                if (i < num - 1) {
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+Шестая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int[] array = new int[num];
+            
+            for (int i = 0; i < num; i++) {
+                if (scanner.hasNextInt()) {
+                    array[i] = scanner.nextInt();
+                }
+            }
+            
+            int mostPopular = array[0];
+            int maxCount = 0;
+            
+            for (int i = 0; i < num; i++) {
+                int currentElement = array[i];
+                int currentCount = 0;
+                
+                for (int num1 = 0; num1 < num; num1++) {
+                    if (array[num1] == currentElement) {
+                        currentCount++;
+                    }
+                }
+                
+                if (currentCount > maxCount) {
+                    maxCount = currentCount;
+                    mostPopular = currentElement;
+                }
+            }
+            
+            System.out.println(mostPopular);
+        }
+    }
+}
+
+
+Седьмая Задача:
+
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int num = scanner.nextInt();
+            int[] original = new int[num];
+            
+            for (int i = 0; i < num; i++) {
+                if (scanner.hasNextInt()) {
+                    original[i] = scanner.nextInt();
+                }
+            }
+            
+            int[] result = new int[num];
+            int index = 0;
+            
+            for (int i = 0; i < num; i++) {
+                if (original[i] < 0) {
+                    result[index] = original[i];
+                    index++;
+                }
+            }
+            
+            for (int i = 0; i < num; i++) {
+                if (original[i] >= 0) {
+                    result[index] = original[i];
+                    index++;
+                }
+            }
+            
+            for (int i = 0; i < num; i++) {
+                System.out.print(result[i]);
+                if (i < num - 1) {
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
