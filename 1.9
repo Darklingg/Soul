@@ -1,0 +1,138 @@
+Первая Задача:
+
+public class NumberDigits {
+    //Write your code here
+
+    public static int sumOfDigits(int num) {
+        int sum = 0;
+        while (num > 0) {
+            sum += num % 10;
+            num /= 10;
+        }
+        return sum;
+    }
+
+    public static void main(String[] args) {
+
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
+        
+        if (scanner.hasNextInt()) {
+            int input = scanner.nextInt();
+            System.out.println(sumOfDigits(input));
+        }
+    }
+}
+
+Вторая Задача:
+
+public class NumberDigits {
+    //Write your code here
+    
+    public static int sumOfSeven(int a, int b) {
+        int sum = 0;
+        
+        int start = Math.max(10, a);
+        int end = Math.min(99, b);
+        
+        for (int i = start; i <= end; i++) {
+            if (i % 7 == 0) {
+                sum += (i / 10) + (i % 10);
+            }
+        }
+        
+        return sum;
+    }
+}
+
+Третья Задача:
+
+public class NumberDigits {
+    //Write your code here
+
+    public static int sumOfThirteen(int num) {
+        int count = 0;
+        
+        for (int i = 0; i < num; i++) {
+            int current = i;
+            int digitSum = 0;
+            
+            while (current > 0) {
+                digitSum += current % 10;
+                current /= 10;
+            }
+            
+            if (digitSum % 13 == 0) {
+                count++;
+            }
+        }
+        
+        return count;
+    }
+}
+
+Четвёртая Задача:
+
+public class NumberDigits {
+    //Write your code here
+
+    public static void binFraction(double x, int num) {
+        double fraction = x - (long) x;
+        
+        for (int i = 0; i < num; i++) {
+            fraction *= 2;
+            int digit = (int) fraction;
+            System.out.print(digit);
+            fraction -= digit;
+        }
+    }
+}
+
+Пятая Задача:
+
+public class MyArrays {
+    //Write your code here
+
+    public static double avgOf4Digit(int[] arr) {
+        double sum = 0;
+        int count = 0;
+        
+        for (int num : arr) {
+            if (num >= 1000 && num <= 9999) {
+                sum += num;
+                count++;
+            }
+        }
+        
+        if (count == 0) {
+            return -1.0;
+        }
+        
+        return sum / count;
+    }
+}
+
+Шестая Задача:
+
+public class MyArrays {
+    //Write your code here
+    
+    public static void minToBegin(int[] array) {
+        if (array == null || array.length <= 1) {
+            return;
+        }
+        
+        int minIndex = 0;
+        for (int i = 1; i < array.length; i++) {
+            if (array[i] < array[minIndex]) {
+                minIndex = i;
+            }
+        }
+        
+        int minTarget = array[minIndex];
+        for (int i = minIndex; i > 0; i--) {
+            array[i] = array[i - 1];
+        }
+        
+        array[0] = minTarget;
+    }
+}
